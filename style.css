@@ -1,0 +1,311 @@
+/* Definição de Variáveis de Cores (Paleta Pastel e Chique) */
+:root {
+    --primary: #6c4f3d; /* Marrom violino amadeirado */
+    --secondary: #e8a7a1; /* Rosa suave/pastel fofinho */
+    --accent: #dfb15b; /* Dourado para detalhes chiques */
+    --bg: #fdf8f5; /* Fundo creme bem aconchegante */
+    --card-bg: #ffffff; /* Fundo puro para contraste dos blocos */
+    --text: #4a3f35; /* Texto escuro suave, sem ser preto puro */
+}
+
+/* Reset Geral de Margens */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Comfortaa', cursive, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    padding: 30px 20px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Tipografia Fofa e Clássica */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--primary);
+}
+
+/* Animações Fluidas */
+@keyframes flutuar {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(3deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes carregarEntrada {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Decorações Musicais Flutuantes */
+.nota-musical {
+    position: fixed;
+    font-size: 28px;
+    color: var(--secondary);
+    opacity: 0.25;
+    z-index: -1;
+}
+
+.nota-1 { top: 12%; left: 4%; animation: flutuar 4s ease-in-out infinite; }
+.nota-2 { top: 45%; right: 6%; animation: flutuar 4.5s ease-in-out infinite 1s; }
+.nota-3 { bottom: 20%; left: 5%; animation: flutuar 3.8s ease-in-out infinite 0.5s; }
+.nota-4 { bottom: 10%; right: 8%; animation: flutuar 5s ease-in-out infinite 1.8s; }
+
+/* Dashboard Wrapper */
+.dashboard {
+    max-width: 1200px;
+    margin: 0 auto;
+    animation: carregarEntrada 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Cabeçalho */
+.main-header {
+    text-align: center;
+    padding: 45px 20px;
+    background: linear-gradient(135deg, #fff5f3 0%, #f7e5e2 100%);
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(108, 79, 61, 0.04);
+    margin-bottom: 35px;
+    border: 2px solid rgba(232, 167, 161, 0.25);
+}
+
+.main-header h1 {
+    font-size: 2.6rem;
+    margin-bottom: 8px;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.main-header p {
+    font-size: 1.1rem;
+    color: #8c7669;
+}
+
+.violin-icon {
+    font-size: 3.5rem;
+    display: inline-block;
+    animation: flutuar 3.5s ease-in-out infinite;
+    margin-bottom: 5px;
+}
+
+/* Estrutura do Grid Responsivo */
+.grid-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+@media (max-width: 960px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Cartões/Seções */
+.card {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 24px rgba(108, 79, 61, 0.03);
+    border: 1px solid rgba(108, 79, 61, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(108, 79, 61, 0.07);
+}
+
+.card h2 {
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 2px dashed #f5e6e1;
+    padding-bottom: 12px;
+    font-size: 1.5rem;
+}
+
+.card-subtitle {
+    margin-bottom: 22px;
+    font-size: 0.9rem;
+    color: #7a685d;
+}
+
+/* Estilização das Tabelas */
+.table-responsive {
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background-color: #fff6f4;
+    color: var(--primary);
+    padding: 14px;
+    font-weight: 700;
+    border-radius: 12px;
+    font-size: 0.9rem;
+}
+
+td {
+    padding: 16px 14px;
+    border-bottom: 1px solid #f7ece9;
+    vertical-align: middle;
+}
+
+/* Campos de Formulário Fofos */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.input-fofo {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #f2e2de;
+    border-radius: 14px;
+    font-family: 'Comfortaa', cursive;
+    color: var(--text);
+    background-color: #fffdfc;
+    transition: all 0.3s ease;
+}
+
+.input-fofo:focus {
+    outline: none;
+    border-color: var(--secondary);
+    box-shadow: 0 0 10px rgba(232, 167, 161, 0.35);
+}
+
+.select-fofo {
+    min-width: 120px;
+    cursor: pointer;
+}
+
+.num-fofo {
+    width: 85px;
+    text-align: center;
+}
+
+.textarea-fofo {
+    resize: vertical;
+}
+
+/* Botões com Degradê Macio */
+.btn-fofo {
+    background: linear-gradient(135deg, var(--secondary) 0%, #e5938b 100%);
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 16px;
+    cursor: pointer;
+    font-family: 'Comfortaa', cursive;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 18px rgba(232, 167, 161, 0.35);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-fofo:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 22px rgba(232, 167, 161, 0.5);
+}
+
+/* Elementos Visuais Especiais (Badges) */
+.badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.badge-presente { background-color: #e6f7ed; color: #1e7e34; }
+.badge-ausente { background-color: #fce8e6; color: #d93025; }
+
+/* Agenda Lateral Modificada */
+.agenda-info {
+    background: linear-gradient(135deg, #fffbf5 0%, #fef3df 100%);
+    border: 2px dashed var(--accent);
+}
+
+.dia-atual {
+    font-size: 1.3rem;
+    color: var(--primary);
+    font-weight: 700;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.agenda-text {
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Seção de Músicas Fixadas */
+.musica-item {
+    background: #fffdfc;
+    border-left: 4px solid var(--accent);
+    padding: 16px;
+    border-radius: 0 16px 16px 0;
+    margin-top: 15px;
+}
+
+.musica-item h4 {
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.codigo-musica {
+    font-family: 'Comfortaa', cursive;
+    white-space: pre-wrap;
+    font-size: 0.85rem;
+    color: #66554b;
+    background: #faf6f2;
+    padding: 12px;
+    border-radius: 10px;
+    line-height: 1.5;
+}
+
+/* Elemento Decorativo Extra */
+.card-motivacional {
+    background: #fff2f4;
+    border-color: #ffd6df;
+    text-align: center;
+}
+
+.titulo-motivado {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    color: #d46a76;
+}
+
+.frase-dia {
+    font-style: italic;
+    font-size: 0.88rem;
+    color: #8a5058;
+    line-height: 1.4;
+}

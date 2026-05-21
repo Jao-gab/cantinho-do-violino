@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantinho do Violino 🎻 Painel do Maestro</title>
+    <!-- Fontes Elegantes e Fofas do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Link para o arquivo de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Elementos Flutuantes de Decoração no Fundo -->
+    <div class="nota-musical nota-1">♩</div>
+    <div class="nota-musical nota-2">♪</div>
+    <div class="nota-musical nota-3">♫</div>
+    <div class="nota-musical nota-4">♬</div>
+
+    <div class="dashboard">
+        
+        <!-- Cabeçalho Principal -->
+        <header class="main-header">
+            <div class="violin-icon">🎻</div>
+            <h1>Cantinho do Violino</h1>
+            <p>Gestão de Aulas Autêntica, Elegante & Carinhosa</p>
+        </header>
+
+        <!-- Grid Principal da Página -->
+        <div class="grid-container">
+            
+            <!-- Coluna da Esquerda: Gerenciamento Ativo -->
+            <main class="main-content">
+                
+                <!-- Bloco de Chamada, Notas e Tarefas -->
+                <section class="card">
+                    <h2><span>📝</span> Diário de Classe Ativo</h2>
+                    <p class="card-subtitle">Faça a chamada, lance as notas e defina as tarefas da semana diretamente abaixo:</p>
+                    
+                    <form>
+                        <div class="table-responsive">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Aluno(a)</th>
+                                        <th>Presença</th>
+                                        <th>Nota de Afinação</th>
+                                        <th>Tarefa de Casa 🏠</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <strong>Clara Melodia</strong><br>
+                                            <span class="badge badge-presente">Presente</span>
+                                        </td>
+                                        <td>
+                                            <select class="input-fofo select-fofo">
+                                                <option value="presente" selected>Presente</option>
+                                                <option value="ausente">Ausente</option>
+                                            </select>
+                                        </td>
+                                        <td>
+                                            <input type="number" class="input-fofo num-fofo" step="0.1" min="0" max="10" value="9.5">
+                                        </td>
+                                        <td>
+                                            <input type="text" class="input-fofo text-fofo" value="Praticar escala de Sol Maior">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <strong>Arthur Acorde</strong><br>
+                                            <span class="badge badge-ausente">Ausente</span>
+                                        </td>
+                                        <td>
+                                            <select class="input-fofo select-fofo">
+                                                <option value="presente">Presente</option>
+                                                <option value="ausente" selected>Ausente</option>
+                                            </select>
+                                        </td>
+                                        <td>
+                                            <input type="number" class="input-fofo num-fofo" step="0.1" min="0" max="10" value="8.0">
+                                        </td>
+                                        <td>
+                                            <input type="text" class="input-fofo text-fofo" value="Estudar a postura correta do arco">
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <button type="submit" class="btn-fofo">✨ Salvar Alterações no Diário</button>
+                    </form>
+                </section>
+
+                <!-- Bloco para Letras e Repertório -->
+                <section class="card">
+                    <h2><span>✨</span> Adicionar Letras e Dicas ao Repertório</h2>
+                    <form>
+                        <div class="form-group">
+                            <label>Título da Canção:</label>
+                            <input type="text" class="input-fofo" placeholder="Ex: Asa Branca, Minueto de Bach..." required>
+                        </div>
+                        <div class="form-group">
+                            <label>Letra, Cifras ou Instruções de Arco:</label>
+                            <textarea class="input-fofo textarea-fofo" rows="5" placeholder="Digite aqui a estrutura da música ou dicas fofas de estudo para o aluno..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-fofo">🎵 Fixar no Painel do Aluno</button>
+                    </form>
+                </section>
+            </main>
+
+            <!-- Coluna da Direita: Agenda e Baú de Músicas -->
+            <aside class="sidebar">
+                
+                <!-- Cartão do Cronograma/Dia de Aula -->
+                <section class="card agenda-info">
+                    <h2><span>📅</span> Cronograma & Agenda</h2>
+                    <div class="dia-atual">
+                        <span>🌸</span> Aula de Hoje
+                    </div>
+                    <p class="agenda-text">
+                        <strong>Status:</strong> Período de aulas da tarde ativo.<br><br>
+                        <em>Lembrete carinhoso:</em> Limpar o espelho e o corpo dos violinos com uma flanela macia após as apresentações! 🎻
+                    </p>
+                </section>
+
+                <!-- Baú de Músicas Fixadas -->
+                <section class="card">
+                    <h2><span>📖</span> Baú de Músicas</h2>
+                    <p class="card-subtitle">Músicas em foco nesta semana:</p>
+                    
+                    <div class="musica-item">
+                        <h4>🎼 Brilha, Brilha Estrelinha</h4>
+                        <pre class="codigo-musica">Brilha, brilha, estrelinha,&#10;Quero ver você brilhar.&#10;Alto, bem alto no céu...&#10;&#10;(Dica: Foco na arcada longa!)</pre>
+                    </div>
+                </section>
+
+                <!-- Cartão Motivacional Extra -->
+                <section class="card card-motivacional">
+                    <h3 class="titulo-motivado">💡 Inspiração do Dia</h3>
+                    <p class="frase-dia">
+                        "A música mora no coração, o violino é só a ponte que deixa ela sair para dançar." 🌟
+                    </p>
+                </section>
+            </aside>
+        </div>
+    </div>
+
+</body>
+</html>
